@@ -1,0 +1,42 @@
+<form>
+<!-- Input básico -->
+<div class="mb-3">
+<label for="nome" class="form-label">Nome</label>
+<input type="text" class="form-control" id="nome">
+</div>
+
+<!-- Textarea -->
+<div class="mb-3">
+<label for="mensagem" class="form-label">Mensagem</label>
+<textarea class="form-control" id="mensagem" rows="3"></textarea>
+</div>
+<!-- Select -->
+<div class="mb-3">
+<label for="opcao" class="form-label">Escolha</label>
+<select class="form-select" id="opcao">
+<option>Opção 1</option>
+<option>Opção 2</option>
+</select>
+</div>
+<!-- Checkboxes -->
+<div class="form-check mb-2">
+<input class="form-check-input" type="checkbox" id="check1">
+<label class="form-check-label" for="check1">Opção A</label>
+</div>
+<!-- Radio -->
+<div class="form-check mb-3">
+<input class="form-check-input" type="radio" name="nivel" id="radio1">
+<label class="form-check-label" for="radio1">Nível 1</label>
+</div>
+<!-- Input Group -->
+<div class="input-group mb-3">
+<span class="input-group-text">@</span>
+<input type="text" class="form-control" placeholder="username">
+</div>
+<!-- Validação -->
+<div class="mb-3">
+<input type="email" class="form-control is-valid" value="email@valido.com">
+<div class="valid-feedback">Perfeito!</div>
+</div>
+<button type="submit" class="btn btn-primary">Enviar</button>
+</form>
